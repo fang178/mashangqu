@@ -1,9 +1,5 @@
 # 码上取（mashangqu）
 
-按 [爱搜云盘](https://pan.ailxw.com) 的样子复刻的长期网盘，跑在 Cloudflare Pages + R2 + KV 上。
-
-在线地址：https://mashangqu.pages.dev
-
 ## 功能
 
 - 公开取件页：输入 5 位数字取件码即可下载文件，支持粘贴分享文案自动识别取件码
